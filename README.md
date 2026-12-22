@@ -125,5 +125,6 @@ Les noms disponibles dépendent des versions et des métriques effectivement enr
 ```bash
 docker compose logs -f book-service-1
 ```
-![Uploading image.png…]()
+<img width="565" height="374" alt="image" src="https://github.com/user-attachments/assets/4b56f3c8-f4ac-4d10-a35a-c93e9210de7b" />
+
 
