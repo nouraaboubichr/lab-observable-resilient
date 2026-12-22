@@ -125,18 +125,5 @@ Les noms disponibles dépendent des versions et des métriques effectivement enr
 ```bash
 docker compose logs -f book-service-1
 ```
+![Uploading image.png…]()
 
-## 9. Instances et persistance
-
-```bash
-curl http://localhost:8081/api/debug/instance
-curl http://localhost:8083/api/debug/instance
-curl http://localhost:8084/api/debug/instance
-```
-
-Les données MySQL sont conservées dans le volume `mysql_data`. `docker compose down` conserve le volume ; `docker compose down -v` le supprime.
-
-## Remarques
-- Le test de concurrence doit être lancé sur un livre neuf avec stock 10 pour obtenir les chiffres théoriques 10/40.
-- Le service de prix comporte aussi des échecs aléatoires : Retry/CircuitBreaker peuvent donc se déclencher ponctuellement même sans arrêt manuel.
-- `Other` doit être diagnostiqué (healthcheck, ID du livre, logs, ports) et ne doit pas être compté comme un conflit normal de stock.
